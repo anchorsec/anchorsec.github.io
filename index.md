@@ -16,3 +16,13 @@ This space hosts:
 - Internet mapping research  
 
 More content coming soon.
+
+## Projects
+
+### Home Climate HQ
+
+*Personal research project · Applied data project · Local-first systems research*
+
+A local-first environmental monitoring and decision-support system exploring comfort, moisture control, natural ventilation, and explainable home-climate analytics.
+
+[View the project overview](/projects/home-climate-hq/)
